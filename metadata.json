@@ -1,0 +1,7 @@
+{
+  "name": "VoxFlow AI",
+  "description": "Enterprise-grade AI Voice Calling Infrastructure with sub-150ms latency, autonomous IVR, and neural vocal synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

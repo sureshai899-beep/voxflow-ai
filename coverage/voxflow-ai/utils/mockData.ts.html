@@ -1,0 +1,724 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Code coverage report for voxflow-ai/utils/mockData.ts</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="../../prettify.css" />
+    <link rel="stylesheet" href="../../base.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="../../favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style type='text/css'>
+        .coverage-summary .sorter {
+            background-image: url(../../sort-arrow-sprite.png);
+        }
+    </style>
+</head>
+    
+<body>
+<div class='wrapper'>
+    <div class='pad1'>
+        <h1><a href="../../index.html">All files</a> / <a href="index.html">voxflow-ai/utils</a> mockData.ts</h1>
+        <div class='clearfix'>
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Statements</span>
+                <span class='fraction'>29/29</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Branches</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Functions</span>
+                <span class='fraction'>0/0</span>
+            </div>
+        
+            
+            <div class='fl pad1y space-right2'>
+                <span class="strong">100% </span>
+                <span class="quiet">Lines</span>
+                <span class='fraction'>29/29</span>
+            </div>
+        
+            
+        </div>
+        <p class="quiet">
+            Press <em>n</em> or <em>j</em> to go to the next uncovered block, <em>b</em>, <em>p</em> or <em>k</em> for the previous block.
+        </p>
+        <template id="filterTemplate">
+            <div class="quiet">
+                Filter:
+                <input type="search" id="fileSearch">
+            </div>
+        </template>
+    </div>
+    <div class='status-line high'></div>
+    <pre><table class="coverage">
+<tr><td class="line-count quiet"><a name='L1'></a><a href='#L1'>1</a>
+<a name='L2'></a><a href='#L2'>2</a>
+<a name='L3'></a><a href='#L3'>3</a>
+<a name='L4'></a><a href='#L4'>4</a>
+<a name='L5'></a><a href='#L5'>5</a>
+<a name='L6'></a><a href='#L6'>6</a>
+<a name='L7'></a><a href='#L7'>7</a>
+<a name='L8'></a><a href='#L8'>8</a>
+<a name='L9'></a><a href='#L9'>9</a>
+<a name='L10'></a><a href='#L10'>10</a>
+<a name='L11'></a><a href='#L11'>11</a>
+<a name='L12'></a><a href='#L12'>12</a>
+<a name='L13'></a><a href='#L13'>13</a>
+<a name='L14'></a><a href='#L14'>14</a>
+<a name='L15'></a><a href='#L15'>15</a>
+<a name='L16'></a><a href='#L16'>16</a>
+<a name='L17'></a><a href='#L17'>17</a>
+<a name='L18'></a><a href='#L18'>18</a>
+<a name='L19'></a><a href='#L19'>19</a>
+<a name='L20'></a><a href='#L20'>20</a>
+<a name='L21'></a><a href='#L21'>21</a>
+<a name='L22'></a><a href='#L22'>22</a>
+<a name='L23'></a><a href='#L23'>23</a>
+<a name='L24'></a><a href='#L24'>24</a>
+<a name='L25'></a><a href='#L25'>25</a>
+<a name='L26'></a><a href='#L26'>26</a>
+<a name='L27'></a><a href='#L27'>27</a>
+<a name='L28'></a><a href='#L28'>28</a>
+<a name='L29'></a><a href='#L29'>29</a>
+<a name='L30'></a><a href='#L30'>30</a>
+<a name='L31'></a><a href='#L31'>31</a>
+<a name='L32'></a><a href='#L32'>32</a>
+<a name='L33'></a><a href='#L33'>33</a>
+<a name='L34'></a><a href='#L34'>34</a>
+<a name='L35'></a><a href='#L35'>35</a>
+<a name='L36'></a><a href='#L36'>36</a>
+<a name='L37'></a><a href='#L37'>37</a>
+<a name='L38'></a><a href='#L38'>38</a>
+<a name='L39'></a><a href='#L39'>39</a>
+<a name='L40'></a><a href='#L40'>40</a>
+<a name='L41'></a><a href='#L41'>41</a>
+<a name='L42'></a><a href='#L42'>42</a>
+<a name='L43'></a><a href='#L43'>43</a>
+<a name='L44'></a><a href='#L44'>44</a>
+<a name='L45'></a><a href='#L45'>45</a>
+<a name='L46'></a><a href='#L46'>46</a>
+<a name='L47'></a><a href='#L47'>47</a>
+<a name='L48'></a><a href='#L48'>48</a>
+<a name='L49'></a><a href='#L49'>49</a>
+<a name='L50'></a><a href='#L50'>50</a>
+<a name='L51'></a><a href='#L51'>51</a>
+<a name='L52'></a><a href='#L52'>52</a>
+<a name='L53'></a><a href='#L53'>53</a>
+<a name='L54'></a><a href='#L54'>54</a>
+<a name='L55'></a><a href='#L55'>55</a>
+<a name='L56'></a><a href='#L56'>56</a>
+<a name='L57'></a><a href='#L57'>57</a>
+<a name='L58'></a><a href='#L58'>58</a>
+<a name='L59'></a><a href='#L59'>59</a>
+<a name='L60'></a><a href='#L60'>60</a>
+<a name='L61'></a><a href='#L61'>61</a>
+<a name='L62'></a><a href='#L62'>62</a>
+<a name='L63'></a><a href='#L63'>63</a>
+<a name='L64'></a><a href='#L64'>64</a>
+<a name='L65'></a><a href='#L65'>65</a>
+<a name='L66'></a><a href='#L66'>66</a>
+<a name='L67'></a><a href='#L67'>67</a>
+<a name='L68'></a><a href='#L68'>68</a>
+<a name='L69'></a><a href='#L69'>69</a>
+<a name='L70'></a><a href='#L70'>70</a>
+<a name='L71'></a><a href='#L71'>71</a>
+<a name='L72'></a><a href='#L72'>72</a>
+<a name='L73'></a><a href='#L73'>73</a>
+<a name='L74'></a><a href='#L74'>74</a>
+<a name='L75'></a><a href='#L75'>75</a>
+<a name='L76'></a><a href='#L76'>76</a>
+<a name='L77'></a><a href='#L77'>77</a>
+<a name='L78'></a><a href='#L78'>78</a>
+<a name='L79'></a><a href='#L79'>79</a>
+<a name='L80'></a><a href='#L80'>80</a>
+<a name='L81'></a><a href='#L81'>81</a>
+<a name='L82'></a><a href='#L82'>82</a>
+<a name='L83'></a><a href='#L83'>83</a>
+<a name='L84'></a><a href='#L84'>84</a>
+<a name='L85'></a><a href='#L85'>85</a>
+<a name='L86'></a><a href='#L86'>86</a>
+<a name='L87'></a><a href='#L87'>87</a>
+<a name='L88'></a><a href='#L88'>88</a>
+<a name='L89'></a><a href='#L89'>89</a>
+<a name='L90'></a><a href='#L90'>90</a>
+<a name='L91'></a><a href='#L91'>91</a>
+<a name='L92'></a><a href='#L92'>92</a>
+<a name='L93'></a><a href='#L93'>93</a>
+<a name='L94'></a><a href='#L94'>94</a>
+<a name='L95'></a><a href='#L95'>95</a>
+<a name='L96'></a><a href='#L96'>96</a>
+<a name='L97'></a><a href='#L97'>97</a>
+<a name='L98'></a><a href='#L98'>98</a>
+<a name='L99'></a><a href='#L99'>99</a>
+<a name='L100'></a><a href='#L100'>100</a>
+<a name='L101'></a><a href='#L101'>101</a>
+<a name='L102'></a><a href='#L102'>102</a>
+<a name='L103'></a><a href='#L103'>103</a>
+<a name='L104'></a><a href='#L104'>104</a>
+<a name='L105'></a><a href='#L105'>105</a>
+<a name='L106'></a><a href='#L106'>106</a>
+<a name='L107'></a><a href='#L107'>107</a>
+<a name='L108'></a><a href='#L108'>108</a>
+<a name='L109'></a><a href='#L109'>109</a>
+<a name='L110'></a><a href='#L110'>110</a>
+<a name='L111'></a><a href='#L111'>111</a>
+<a name='L112'></a><a href='#L112'>112</a>
+<a name='L113'></a><a href='#L113'>113</a>
+<a name='L114'></a><a href='#L114'>114</a>
+<a name='L115'></a><a href='#L115'>115</a>
+<a name='L116'></a><a href='#L116'>116</a>
+<a name='L117'></a><a href='#L117'>117</a>
+<a name='L118'></a><a href='#L118'>118</a>
+<a name='L119'></a><a href='#L119'>119</a>
+<a name='L120'></a><a href='#L120'>120</a>
+<a name='L121'></a><a href='#L121'>121</a>
+<a name='L122'></a><a href='#L122'>122</a>
+<a name='L123'></a><a href='#L123'>123</a>
+<a name='L124'></a><a href='#L124'>124</a>
+<a name='L125'></a><a href='#L125'>125</a>
+<a name='L126'></a><a href='#L126'>126</a>
+<a name='L127'></a><a href='#L127'>127</a>
+<a name='L128'></a><a href='#L128'>128</a>
+<a name='L129'></a><a href='#L129'>129</a>
+<a name='L130'></a><a href='#L130'>130</a>
+<a name='L131'></a><a href='#L131'>131</a>
+<a name='L132'></a><a href='#L132'>132</a>
+<a name='L133'></a><a href='#L133'>133</a>
+<a name='L134'></a><a href='#L134'>134</a>
+<a name='L135'></a><a href='#L135'>135</a>
+<a name='L136'></a><a href='#L136'>136</a>
+<a name='L137'></a><a href='#L137'>137</a>
+<a name='L138'></a><a href='#L138'>138</a>
+<a name='L139'></a><a href='#L139'>139</a>
+<a name='L140'></a><a href='#L140'>140</a>
+<a name='L141'></a><a href='#L141'>141</a>
+<a name='L142'></a><a href='#L142'>142</a>
+<a name='L143'></a><a href='#L143'>143</a>
+<a name='L144'></a><a href='#L144'>144</a>
+<a name='L145'></a><a href='#L145'>145</a>
+<a name='L146'></a><a href='#L146'>146</a>
+<a name='L147'></a><a href='#L147'>147</a>
+<a name='L148'></a><a href='#L148'>148</a>
+<a name='L149'></a><a href='#L149'>149</a>
+<a name='L150'></a><a href='#L150'>150</a>
+<a name='L151'></a><a href='#L151'>151</a>
+<a name='L152'></a><a href='#L152'>152</a>
+<a name='L153'></a><a href='#L153'>153</a>
+<a name='L154'></a><a href='#L154'>154</a>
+<a name='L155'></a><a href='#L155'>155</a>
+<a name='L156'></a><a href='#L156'>156</a>
+<a name='L157'></a><a href='#L157'>157</a>
+<a name='L158'></a><a href='#L158'>158</a>
+<a name='L159'></a><a href='#L159'>159</a>
+<a name='L160'></a><a href='#L160'>160</a>
+<a name='L161'></a><a href='#L161'>161</a>
+<a name='L162'></a><a href='#L162'>162</a>
+<a name='L163'></a><a href='#L163'>163</a>
+<a name='L164'></a><a href='#L164'>164</a>
+<a name='L165'></a><a href='#L165'>165</a>
+<a name='L166'></a><a href='#L166'>166</a>
+<a name='L167'></a><a href='#L167'>167</a>
+<a name='L168'></a><a href='#L168'>168</a>
+<a name='L169'></a><a href='#L169'>169</a>
+<a name='L170'></a><a href='#L170'>170</a>
+<a name='L171'></a><a href='#L171'>171</a>
+<a name='L172'></a><a href='#L172'>172</a>
+<a name='L173'></a><a href='#L173'>173</a>
+<a name='L174'></a><a href='#L174'>174</a>
+<a name='L175'></a><a href='#L175'>175</a>
+<a name='L176'></a><a href='#L176'>176</a>
+<a name='L177'></a><a href='#L177'>177</a>
+<a name='L178'></a><a href='#L178'>178</a>
+<a name='L179'></a><a href='#L179'>179</a>
+<a name='L180'></a><a href='#L180'>180</a>
+<a name='L181'></a><a href='#L181'>181</a>
+<a name='L182'></a><a href='#L182'>182</a>
+<a name='L183'></a><a href='#L183'>183</a>
+<a name='L184'></a><a href='#L184'>184</a>
+<a name='L185'></a><a href='#L185'>185</a>
+<a name='L186'></a><a href='#L186'>186</a>
+<a name='L187'></a><a href='#L187'>187</a>
+<a name='L188'></a><a href='#L188'>188</a>
+<a name='L189'></a><a href='#L189'>189</a>
+<a name='L190'></a><a href='#L190'>190</a>
+<a name='L191'></a><a href='#L191'>191</a>
+<a name='L192'></a><a href='#L192'>192</a>
+<a name='L193'></a><a href='#L193'>193</a>
+<a name='L194'></a><a href='#L194'>194</a>
+<a name='L195'></a><a href='#L195'>195</a>
+<a name='L196'></a><a href='#L196'>196</a>
+<a name='L197'></a><a href='#L197'>197</a>
+<a name='L198'></a><a href='#L198'>198</a>
+<a name='L199'></a><a href='#L199'>199</a>
+<a name='L200'></a><a href='#L200'>200</a>
+<a name='L201'></a><a href='#L201'>201</a>
+<a name='L202'></a><a href='#L202'>202</a>
+<a name='L203'></a><a href='#L203'>203</a>
+<a name='L204'></a><a href='#L204'>204</a>
+<a name='L205'></a><a href='#L205'>205</a>
+<a name='L206'></a><a href='#L206'>206</a>
+<a name='L207'></a><a href='#L207'>207</a>
+<a name='L208'></a><a href='#L208'>208</a>
+<a name='L209'></a><a href='#L209'>209</a>
+<a name='L210'></a><a href='#L210'>210</a>
+<a name='L211'></a><a href='#L211'>211</a>
+<a name='L212'></a><a href='#L212'>212</a>
+<a name='L213'></a><a href='#L213'>213</a>
+<a name='L214'></a><a href='#L214'>214</a></td><td class="line-coverage quiet"><span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-yes">3x</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span>
+<span class="cline-any cline-neutral">&nbsp;</span></td><td class="text"><pre class="prettyprint lang-js">&nbsp;
+import { Agent, CallLog, CallStatus, Sentiment, Integration, Metric, Lead, Ticket, TeamMember, ApiKey, Webhook, RoutingRule, Report, JobListing, BlogPost, RoleType } from '../types.ts';
+&nbsp;
+export const agents: Agent[] = [
+  { id: '1', name: 'Sarah Miller', avatar: 'https://picsum.photos/100/100?random=1', status: 'Online', role: 'Support Lead' },
+  { id: '2', name: 'John Doe', avatar: 'https://picsum.photos/100/100?random=2', status: 'Busy', role: 'AI Specialist' },
+  { id: '3', name: 'Jane Smith', avatar: 'https://picsum.photos/100/100?random=3', status: 'Offline', role: 'Billing Agent' },
+  { id: '4', name: 'AI Bot - Nova', avatar: 'https://picsum.photos/100/100?random=4', status: 'Online', role: 'Tier 1 Support' },
+];
+&nbsp;
+export const recentCalls: CallLog[] = [
+  { id: '12345', customerName: 'John Doe', phoneNumber: '+1-555-1234', agent: 'OrderBot 3000', duration: '02:45', status: CallStatus.Completed, date: '2023-10-26 10:05 AM', sentiment: Sentiment.Positive, tags: ['Resolved'] },
+  { id: '12346', customerName: 'Jane Smith', phoneNumber: '+1-555-5678', agent: 'SupportAI Alpha', duration: '05:12', status: CallStatus.Completed, date: '2023-10-26 09:58 AM', sentiment: Sentiment.Positive, tags: ['Escalated'] },
+  { id: '12347', customerName: 'Unknown', phoneNumber: '+1-555-8765', agent: 'General Inquiries', duration: '00:30', status: CallStatus.Missed, date: '2023-10-26 09:45 AM', sentiment: Sentiment.Negative, tags: ['Callback'] },
+  { id: '12348', customerName: 'Peter Jones', phoneNumber: '+1-555-4321', agent: 'OrderBot 3000', duration: '03:22', status: CallStatus.Completed, date: '2023-10-25 04:30 PM', sentiment: Sentiment.Positive, tags: ['Upsell'] },
+  { id: '12349', customerName: 'Mary Williams', phoneNumber: '+1-555-9900', agent: 'SupportAI Alpha', duration: '01:55', status: CallStatus.Voicemail, date: '2023-10-25 03:15 PM', sentiment: Sentiment.Neutral, tags: ['Voicemail'] },
+];
+&nbsp;
+export const dashboardMetrics: Metric[] = [
+  { label: 'Calls Today', value: '1,234', change: 5.2, trend: 'up' },
+  { label: 'Avg. Resolution Time', value: '3m 45s', change: -1.1, trend: 'down' }, // down is good for time
+  { label: 'CSAT Score', value: '92.8%', change: 0.8, trend: 'up' },
+  { label: 'Active Agents', value: '12', change: 2.0, trend: 'up' },
+];
+&nbsp;
+export const integrationsList: Integration[] = [
+  { id: 'sf', name: 'Salesforce', logo: 'https://cdn.worldvectorlogo.com/logos/salesforce-2.svg', status: 'Connected', description: 'Sync contacts and leads automatically.' },
+  { id: 'hs', name: 'HubSpot', logo: 'https://cdn.worldvectorlogo.com/logos/hubspot.svg', status: 'Not Connected', description: 'Manage tickets and deals from VoxAssist.' },
+  { id: 'slack', name: 'Slack', logo: 'https://cdn.worldvectorlogo.com/logos/slack-new-logo.svg', status: 'Connected', description: 'Receive real-time alerts in your channels.' },
+  { id: 'pd', name: 'Pipedrive', logo: 'https://cdn.worldvectorlogo.com/logos/pipedrive.svg', status: 'Action Required', description: 'Re-authentication needed.' },
+  { id: 'zoho', name: 'Zoho CRM', logo: 'https://upload.wikimedia.org/wikipedia/commons/2/29/Zoho_Corporation_logo.png', status: 'Not Connected', description: 'Sync customer data and streamline workflows.' },
+  { id: 'zendesk', name: 'Zendesk', logo: 'https://cdn.worldvectorlogo.com/logos/zendesk-1.svg', status: 'Connected', description: 'Create support tickets from calls.' },
+];
+&nbsp;
+export const leadsData: Lead[] = [
+  { id: '1', name: 'Annette Black', company: 'Innovate Inc.', email: 'annette@innovate.com', status: 'Qualified', lastContact: '2 days ago', score: 85 },
+  { id: '2', name: 'Cody Fisher', company: 'Tech Solutions', email: 'cody@techsol.com', status: 'Contacted', lastContact: '4 days ago', score: 72 },
+  { id: '3', name: 'Wade Warren', company: 'Future Group', email: 'wade@future.com', status: 'New', lastContact: '1 week ago', score: 65 },
+  { id: '4', name: 'Jane Cooper', company: 'Data Systems', email: 'jane@datasys.com', status: 'Qualified', lastContact: '3 hours ago', score: 91 },
+  { id: '5', name: 'Guy Hawkins', company: 'Creative Co.', email: 'guy@creative.com', status: 'New', lastContact: '5 days ago', score: 45 },
+];
+&nbsp;
+export const ticketsData: Ticket[] = [
+  { id: '12345', subject: 'Login issue on mobile app', requester: 'John Doe', status: 'Open', priority: 'High', agent: 'Sarah Miller', date: '2024-07-29' },
+  { id: '12344', subject: 'Billing question', requester: 'Jane Smith', status: 'In Progress', priority: 'Medium', agent: 'John Doe', date: '2024-07-29' },
+  { id: '12343', subject: 'Feature request: Dark Mode', requester: 'Alex Ray', status: 'Resolved', priority: 'Low', agent: 'AI Bot - Nova', date: '2024-07-28' },
+  { id: '12342', subject: 'Cannot reset password', requester: 'Emily White', status: 'In Progress', priority: 'High', agent: 'Sarah Miller', date: '2024-07-28' },
+  { id: '12341', subject: 'API integration help', requester: 'Chris Green', status: 'Closed', priority: 'Medium', agent: 'AI Bot - Nova', date: '2024-07-27' },
+];
+&nbsp;
+export const teamData: TeamMember[] = [
+  { id: '1', name: 'Olivia Rhye', email: 'olivia@voxassist.ai', role: RoleType.Admin, status: 'Active', lastLogin: '2 hours ago', avatar: 'https://picsum.photos/100/100?random=10' },
+  { id: '2', name: 'Phoenix Baker', email: 'phoenix@voxassist.ai', role: RoleType.Agent, status: 'Active', lastLogin: 'Yesterday', avatar: 'https://picsum.photos/100/100?random=11' },
+  { id: '3', name: 'Lana Steiner', email: 'lana@voxassist.ai', role: RoleType.Viewer, status: 'Pending', lastLogin: 'Never', avatar: 'https://picsum.photos/100/100?random=12' },
+  { id: '4', name: 'Drew Cano', email: 'drew@voxassist.ai', role: RoleType.Agent, status: 'Inactive', lastLogin: '2 weeks ago', avatar: 'https://picsum.photos/100/100?random=13' },
+];
+&nbsp;
+export const apiKeysData: ApiKey[] = [
+  { id: '1', name: 'Production Server', prefix: 'va_pk_...a1b2', created: 'Oct 12, 2023', status: 'Active', lastUsed: '1,234' },
+  { id: '2', name: 'Staging Environment', prefix: 'va_pk_...c3d4', created: 'Sep 28, 2023', status: 'Active', lastUsed: '567' },
+  { id: '3', name: 'Old Dev Key', prefix: 'va_pk_...e5f6', created: 'Jul 1, 2023', status: 'Revoked', lastUsed: '0' },
+];
+&nbsp;
+export const webhooksData: Webhook[] = [
+  { id: '1', url: 'https://api.your-crm.com/v1/hooks/vox', events: ['call.completed', 'lead.created'], status: 'Active' },
+  { id: '2', url: 'https://hooks.slack.com/services/T000...', events: ['agent.unavailable'], status: 'Failing' },
+];
+&nbsp;
+export const routingRulesData: RoutingRule[] = [
+  { id: '1', name: 'After-Hours Support', condition: 'Time is After 6 PM', action: 'Route to Voicemail', active: true, priority: 1 },
+  { id: '2', name: 'Sales Inquiries', condition: 'Intent is "Sales"', action: 'Route to Sales Queue', active: true, priority: 2 },
+  { id: '3', name: 'VIP Customer Support', condition: 'Caller is in "VIP List"', action: 'Hand off to Tier 2 Agent', active: true, priority: 3 },
+];
+&nbsp;
+export const reportsHistory: Report[] = [
+  { id: '1', name: 'Q3 Agent Performance Review', date: 'Oct 2, 2023', type: 'Performance', status: 'Completed' },
+  { id: '2', name: 'Weekly Usage Summary', date: 'Sep 28, 2023', type: 'Usage', status: 'Completed' },
+  { id: '3', name: 'Live Chat Activity Log', date: 'Sep 25, 2023', type: 'Activity', status: 'In Progress' },
+  { id: '4', name: 'September Billing Report', date: 'Sep 22, 2023', type: 'Usage', status: 'Failed' },
+];
+&nbsp;
+export const jobListings: JobListing[] = [
+  { id: '1', title: 'Senior Backend Engineer', department: 'Engineering', location: 'Remote', type: 'Full-time' },
+  { id: '2', title: 'Product Manager, AI Platforms', department: 'Product', location: 'New York, NY', type: 'Full-time' },
+  { id: '3', title: 'Enterprise Account Executive', department: 'Sales', location: 'London, UK', type: 'Full-time' },
+];
+&nbsp;
+export const blogPosts: BlogPost[] = [
+  { id: '1', title: 'The Future of Conversational AI in 2024', excerpt: 'Explore the upcoming trends and innovations that are shaping the future of AI-driven customer interactions.', date: 'January 15, 2024', category: 'AI in CX', image: 'https://picsum.photos/600/400?random=55' },
+  { id: '2', title: 'VoxAssist AI: A Look Under the Hood', excerpt: 'A deep dive into the architecture and machine learning models that power our intelligent agents.', date: 'January 12, 2024', category: 'Product Updates', image: 'https://picsum.photos/600/400?random=56' },
+  { id: '3', title: 'Case Study: How We Boosted CSAT by 40%', excerpt: 'Discover how our client, a leading e-commerce brand, leveraged VoxAssist AI to achieve unprecedented results.', date: 'January 10, 2024', category: 'Case Studies', image: 'https://picsum.photos/600/400?random=57' },
+];
+&nbsp;
+export const agentPerformanceData = [
+  { id: '1', name: 'Sarah Jenkins', team: 'Enterprise Support', avatar: 'https://picsum.photos/100/100?random=101', overall: 96.8, resolution: '99%', csat: '4.9/5', adherence: '98%', handleTime: '3m 15s', trend: 'up' },
+  { id: '2', name: 'AI Agent - Nova', team: 'AI Tier 1', avatar: 'https://picsum.photos/100/100?random=102', overall: 94.5, resolution: '98%', csat: '4.7/5', adherence: '100%', handleTime: '2m 45s', trend: 'up' },
+  { id: '3', name: 'Michael Chen', team: 'General Inquiries', avatar: 'https://picsum.photos/100/100?random=103', overall: 85.3, resolution: '88%', csat: '4.5/5', adherence: '92%', handleTime: '4m 20s', trend: 'down' },
+  { id: '4', name: 'Jessica Carter', team: 'Billing &amp; Accounts', avatar: 'https://picsum.photos/100/100?random=104', overall: 79.1, resolution: '82%', csat: '4.2/5', adherence: '88%', handleTime: '5m 10s', trend: 'down' },
+];
+&nbsp;
+export const agentPerformanceChartData = [
+   { name: 'CSAT', AI: 4.7, Human: 4.5 },
+   { name: 'Resolution', AI: 98, Human: 95 },
+   { name: 'Adherence', AI: 100, Human: 92 },
+   { name: 'Speed', AI: 95, Human: 80 },
+];
+&nbsp;
+export const useCases = [
+  { title: '24/7 Order Support', description: 'Provide round-the-clock assistance for order tracking and product inquiries to boost customer satisfaction.', icon: 'ShoppingCart', industry: 'E-commerce' },
+  { title: 'Appointment Scheduling', description: 'Automate the booking and reminder process for patients, reducing no-shows and administrative workload.', icon: 'Calendar', industry: 'Healthcare' },
+  { title: 'Lead Qualification', description: 'Instantly qualify leads from your website and route them to the right sales team members in the financial sector.', icon: 'Landmark', industry: 'Finance' },
+  { title: 'Instant Lead Capture', description: 'Engage website visitors proactively to capture high-quality leads before they leave your site.', icon: 'Target', industry: 'Lead Generation' },
+  { title: 'Patient Onboarding', description: 'Streamline the new patient registration process, collecting necessary information efficiently and securely.', icon: 'FileText', industry: 'Healthcare' },
+  { title: 'Cart Abandonment Recovery', description: 'Proactively engage users who abandon their shopping carts with personalized offers to increase conversion rates.', icon: 'ShoppingCart', industry: 'E-commerce' },
+];
+&nbsp;
+export const adminUsersData = [
+  { id: '1', name: 'Alex Johnson', email: 'alex.j@example.com', role: 'Administrator', status: 'Active', lastLogin: '2 hours ago', avatar: 'https://picsum.photos/50/50?random=90' },
+  { id: '2', name: 'Maria Garcia', email: 'maria.g@example.com', role: 'Support Agent', status: 'Active', lastLogin: 'Yesterday', avatar: 'https://picsum.photos/50/50?random=91' },
+  { id: '3', name: 'David Smith', email: 'david.s@example.com', role: 'Viewer', status: 'Pending', lastLogin: 'Never', avatar: 'https://picsum.photos/50/50?random=92' },
+  { id: '4', name: 'Emily Chen', email: 'emily.c@example.com', role: 'Support Agent', status: 'Inactive', lastLogin: '2 weeks ago', avatar: 'https://picsum.photos/50/50?random=93' },
+];
+&nbsp;
+export const knowledgeBaseSources = [
+  { name: 'Product_Manual_v2.pdf', type: 'File', date: '2023-10-26', status: 'Completed' },
+  { name: 'https://voxassist.ai/pricing', type: 'URL', date: '2023-10-25', status: 'Processing' },
+  { name: 'onboarding_guide.docx', type: 'File', date: '2023-10-24', status: 'Error' },
+];
+&nbsp;
+export const publicTeam = [
+  { name: 'John Doe', role: 'Co-Founder &amp; CEO', image: 'https://picsum.photos/200/200?random=110' },
+  { name: 'Jane Smith', role: 'Co-Founder &amp; CTO', image: 'https://picsum.photos/200/200?random=111' },
+  { name: 'Michael Johnson', role: 'Lead AI Engineer', image: 'https://picsum.photos/200/200?random=112' },
+  { name: 'Emily Davis', role: 'Head of Product', image: 'https://picsum.photos/200/200?random=113' },
+];
+&nbsp;
+export const testimonials = [
+  { name: 'Jane Doe', role: 'Support Lead, Innovate Inc.', text: '"VoxAssist AI transformed our support, reducing response times by 90%! Our customer satisfaction scores have never been higher. A true game-changer."', image: 'https://picsum.photos/100/100?random=120' },
+  { name: 'John Smith', role: 'CEO, Tech Solutions', text: '"The ease of implementation was incredible. We were up and running in a single day, and the AI\'s learning curve was surprisingly fast."', image: 'https://picsum.photos/100/100?random=121' },
+  { name: 'Emily Carter', role: 'COO, Global Connect', text: '"An essential tool for any business serious about customer care. It\'s like having a superhuman support team available 24/7."', image: 'https://picsum.photos/100/100?random=122' },
+  { name: 'Michael Brown', role: 'VP of Operations, NextGen Retail', text: '"Our agents are now free to focus on complex issues, as VoxAssist handles 80% of routine inquiries flawlessly. It\'s boosted morale and efficiency."', image: 'https://picsum.photos/100/100?random=123' },
+  { name: 'Sarah Williams', role: 'Head of Customer Experience, Fintech Innovators', text: '"The analytics dashboard provides invaluable insights into our customer interactions. We\'re making smarter decisions thanks to the data."', image: 'https://picsum.photos/100/100?random=124' },
+  { name: 'David Chen', role: 'Founder, E-commerce Startup', text: '"A must-have for scaling support without scaling costs. The ROI was clear within the first quarter. Highly recommended!"', image: 'https://picsum.photos/100/100?random=125' },
+];
+&nbsp;
+export const activityLogsData = [
+  { id: '1', user: 'Olivia Rhye', email: 'olivia@example.com', avatar: 'https://picsum.photos/100/100?random=20', action: "Updated agent 'Sales Bot'", details: 'Changed the welcome message prompt.', ip: '192.168.1.1', timestamp: 'Oct 26, 2023, 10:15 AM' },
+  { id: '2', user: 'Phoenix Baker', email: 'phoenix@example.com', avatar: 'https://picsum.photos/100/100?random=21', action: 'User logged in', details: 'Successful login from new device.', ip: '203.0.113.25', timestamp: 'Oct 26, 2023, 09:45 AM' },
+  { id: '3', user: 'Lana Steiner', email: 'lana@example.com', avatar: 'https://picsum.photos/100/100?random=22', action: 'Invited new user', details: "Invited david@example.com as 'Agent'.", ip: '198.51.100.3', timestamp: 'Oct 25, 2023, 04:30 PM' },
+  { id: '4', user: 'Phoenix Baker', email: 'phoenix@example.com', avatar: 'https://picsum.photos/100/100?random=21', action: 'Created new agent', details: "Agent 'Support Assistant' was created.", ip: '203.0.113.25', timestamp: 'Oct 25, 2023, 11:10 AM' },
+  { id: '5', user: 'Olivia Rhye', email: 'olivia@example.com', avatar: 'https://picsum.photos/100/100?random=20', action: 'Updated billing settings', details: 'Changed payment method to **** 1234.', ip: '192.168.1.1', timestamp: 'Oct 24, 2023, 02:00 PM' },
+  { id: '6', user: 'Demi Wilkinson', email: 'demi@example.com', avatar: 'https://picsum.photos/100/100?random=23', action: 'Permission change', details: "Lana's role changed from 'Agent' to 'Admin'.", ip: '198.51.100.3', timestamp: 'Oct 23, 2023, 05:55 PM' },
+];
+&nbsp;
+export const billingHistoryData = [
+  { id: 'INV-20240723', date: 'July 23, 2024', description: 'VoxAssist AI - Pro Plan', amount: '$99.00', status: 'Paid', method: 'Visa ending in 1234' },
+  { id: 'INV-20240623', date: 'June 23, 2024', description: 'VoxAssist AI - Pro Plan', amount: '$99.00', status: 'Paid', method: 'Visa ending in 1234' },
+  { id: 'INV-20240523', date: 'May 23, 2024', description: 'VoxAssist AI - Pro Plan', amount: '$99.00', status: 'Failed', method: 'Visa ending in 1234' },
+  { id: 'INV-20240423', date: 'April 23, 2024', description: 'VoxAssist AI - Pro Plan', amount: '$99.00', status: 'Paid', method: 'Visa ending in 1234' },
+];
+&nbsp;
+export const sentimentDetailsData = [
+  { callId: '#8A3F-1', timestamp: '2023-10-26 14:30', agent: 'Jane Doe', sentiment: 'Positive', score: 9.2 },
+  { callId: '#9C2E-5', timestamp: '2023-10-26 11:15', agent: 'John Smith', sentiment: 'Negative', score: 3.4 },
+  { callId: '#B1D9-3', timestamp: '2023-10-25 18:45', agent: 'Alex Ray', sentiment: 'Neutral', score: 5.8 },
+  { callId: '#F4A8-7', timestamp: '2023-10-25 09:05', agent: 'Jane Doe', sentiment: 'Positive', score: 8.9 },
+];
+&nbsp;
+export const depthDetailsData = [
+  { id: '#8A2BE2', date: '2023-10-26', agent: 'BillingBot V2', intent: 'Payment Issue', turns: 12, complexity: 2.8, complexityLabel: 'Complex' },
+  { id: '#00FFFF', date: '2023-10-26', agent: 'SupportPro', intent: 'Order Status', turns: 6, complexity: 1.1, complexityLabel: 'Simple' },
+  { id: '#1C2541', date: '2023-10-25', agent: 'BillingBot V2', intent: 'Refund Request', turns: 9, complexity: 1.9, complexityLabel: 'Moderate' },
+  { id: '#3A506B', date: '2023-10-25', agent: 'GeneralAssist', intent: 'General Inquiry', turns: 4, complexity: 0.8, complexityLabel: 'Simple' },
+];
+&nbsp;
+export const phoneNumbersData = [
+  { id: '1', number: '+1 (555) 123-4567', label: 'Main Support Line', agent: 'Customer Service Bot', status: 'Active' },
+  { id: '2', number: '+1 (555) 987-6543', label: 'Sales Inquiries', agent: 'Unassigned', status: 'Active' },
+  { id: '3', number: '+1 (555) 246-8135', label: 'Billing Support', agent: 'Finance Assistant', status: 'Pending' },
+];
+&nbsp;
+export const faqHeatmapData = [
+  { topic: 'Password Reset', type: 'Account', count: 180, color: 'bg-indigo-700' },
+  { topic: 'Billing Inquiry', type: 'Billing', count: 150, color: 'bg-purple-700' },
+  { topic: 'Order Status', type: 'Orders', count: 140, color: 'bg-purple-600' },
+  { topic: 'Product Feature', type: 'Product', count: 120, color: 'bg-indigo-800' },
+  { topic: 'Cancel Subscription', type: 'Account', count: 100, color: 'bg-gray-700' },
+  { topic: 'Technical Issue', type: 'Tech', count: 90, color: 'bg-purple-600' },
+  { topic: 'Update Account', type: 'Account', count: 80, color: 'bg-gray-700' },
+  { topic: 'Refund Request', type: 'Billing', count: 75, color: 'bg-purple-700' },
+  { topic: 'Login Help', type: 'Account', count: 60, color: 'bg-slate-700' },
+  { topic: 'Service Outage', type: 'Tech', count: 50, color: 'bg-indigo-700' },
+];
+&nbsp;
+export const knowledgeGapsData = [
+  { topic: 'Technical Issue', attempts: 1830, resolution: '65%', color: 'text-[#ef4444]' },
+  { topic: 'Refund Request', attempts: 880, resolution: '72%', color: 'text-[#f59e0b]' },
+  { topic: 'Product Feature', attempts: 1120, resolution: '78%', color: 'text-[#f59e0b]' },
+  { topic: 'Billing Inquiry', attempts: 950, resolution: '85%', color: 'text-[#10b981]' },
+  { topic: 'Login Help', attempts: 410, resolution: '89%', color: 'text-[#10b981]' },
+];
+&nbsp;
+export const caseStudies = [
+  { id: '1', title: 'Global Connect Scales Support by 500%', company: 'Global Connect', industry: 'Telecommunications', impact: 'Reduced wait times by 95%', image: 'https://picsum.photos/600/400?random=130' },
+  { id: '2', title: 'Fintech Innovators: Automated Fraud Detection', company: 'Fintech Innovators', industry: 'Finance', impact: 'Saved $2M in annual fraud costs', image: 'https://picsum.photos/600/400?random=131' },
+  { id: '3', title: 'NextGen Retail: 24/7 Personal Shopping Assistant', company: 'NextGen Retail', industry: 'E-commerce', impact: 'Increased AOV by 25%', image: 'https://picsum.photos/600/400?random=132' },
+];
+&nbsp;
+export const pressReleases = [
+  { id: '1', title: 'VoxAssist AI Raises $50M Series B to Expand Global Footprint', date: 'October 15, 2023', source: 'TechCrunch' },
+  { id: '2', title: 'VoxAssist Launches New "Voice Engine 2.0" with Ultra-Low Latency', date: 'September 20, 2023', source: 'Press Release' },
+  { id: '3', title: 'VoxAssist AI Named "Best AI Support Tool" by SaaS Weekly', date: 'August 10, 2023', source: 'SaaS Weekly' },
+];
+&nbsp;</pre></td></tr></table></pre>
+
+                <div class='push'></div><!-- for sticky footer -->
+            </div><!-- /wrapper -->
+            <div class='footer quiet pad2 space-top1 center small'>
+                Code coverage generated by
+                <a href="https://istanbul.js.org/" target="_blank" rel="noopener noreferrer">istanbul</a>
+                at 2026-02-26T09:27:59.968Z
+            </div>
+        <script src="../../prettify.js"></script>
+        <script>
+            window.onload = function () {
+                prettyPrint();
+            };
+        </script>
+        <script src="../../sorter.js"></script>
+        <script src="../../block-navigation.js"></script>
+    </body>
+</html>
+    
